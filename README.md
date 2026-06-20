@@ -11,7 +11,7 @@ create a branch, make a change, commit it, push, and open a PR for review.
 
 - Get comfortable with branches and commits
 - Understand how a pull request is opened and reviewed
-- Successfuly merge my first contribution
+- Successfully merge my first contribution
 
 ## License
 
